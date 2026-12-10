@@ -1,0 +1,8 @@
+# metalm hooks (metalm skills/metalm-setup/templates/pre-commit-config.yaml).
+# This repo uses only the skill-width hook so far; run `pre-commit install` once
+# per checkout.
+repos:
+  - repo: https://github.com/nagarkar/metalm
+    rev: 4070535db98f7e30e0ebd99b9b50509003d076cc   # update with: pre-commit autoupdate --bleeding-edge --repo https://github.com/nagarkar/metalm
+    hooks:
+      - id: skill-width      # skill markdown 80 columns wide (metalm guidelines/coding.md#surfaces)
